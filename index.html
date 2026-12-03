@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St George Coffee Shop &amp; Wine Bar — St Martin's Lane, London</title>
+<meta name="description" content="Coffee shop by day, French natural-wine bar by evening, a short walk from Trafalgar Square. Breakfast, wine-bar plates and natural wine at 112 St Martin's Lane, London.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        forest: '#1c2b21',
+        forestdeep: '#14211a',
+        cream: '#f7f1e5',
+        parchment: '#efe6d3',
+        gold: '#b98a2f',
+        goldlight: '#d9b45b',
+        wine: '#6e2b2b',
+        ink: '#2b2620'
+      },
+      fontFamily: {
+        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['Jost', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #f7f1e5; }
+  .gold-rule { height: 1px; background: linear-gradient(90deg, transparent, #b98a2f, transparent); }
+  .menu-dot { border-bottom: 1px dotted #b98a2f; }
+</style>
+</head>
+<body class="font-sans text-ink antialiased overflow-x-hidden">
+
+<!-- Nav -->
+<header class="bg-forest text-cream sticky top-0 z-50 shadow-md">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="#top" class="flex items-center gap-3 min-h-[44px]">
+      <img src="assets/logo.png" alt="St George dragon logo" class="h-10 w-auto">
+      <span class="font-serif text-xl sm:text-2xl tracking-wide">St George</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm tracking-widest uppercase">
+      <a href="#menu" class="hover:text-goldlight transition min-h-[44px] flex items-center">Menu</a>
+      <a href="#reviews" class="hover:text-goldlight transition min-h-[44px] flex items-center">Reviews</a>
+      <a href="#visit" class="hover:text-goldlight transition min-h-[44px] flex items-center">Visit Us</a>
+      <a href="tel:+442085699369" class="bg-gold hover:bg-goldlight text-forestdeep font-medium px-5 py-2.5 rounded-full transition min-h-[44px] flex items-center">Call Us</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-forestdeep border-t border-white/10 px-4 pb-4 text-sm tracking-widest uppercase">
+    <a href="#menu" class="block py-3 border-b border-white/10 min-h-[44px] flex items-center">Menu</a>
+    <a href="#reviews" class="block py-3 border-b border-white/10 min-h-[44px] flex items-center">Reviews</a>
+    <a href="#visit" class="block py-3 border-b border-white/10 min-h-[44px] flex items-center">Visit Us</a>
+    <a href="tel:+442085699369" class="block py-3 text-goldlight min-h-[44px] flex items-center">Call +44 20 8569 9369</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="top" class="bg-forest text-cream">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 text-center">
+    <img src="assets/logo.png" alt="St George dragon logo" class="h-24 sm:h-28 w-auto mx-auto mb-6">
+    <p class="tracking-[0.3em] uppercase text-goldlight text-xs sm:text-sm mb-4">Coffee Shop &amp; Wine Bar · St Martin&rsquo;s Lane</p>
+    <h1 class="font-serif text-4xl sm:text-6xl leading-tight font-semibold max-w-3xl mx-auto">Coffee by day, French natural wine by evening.</h1>
+    <p class="mt-5 text-base sm:text-lg text-cream/80 max-w-2xl mx-auto">A short walk from Trafalgar Square — breakfast and coffee in the morning, wine-bar plates and natural wine as the evening comes in. Rustic brick, school chairs, tiny tables.</p>
+    <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="tel:+442085699369" class="bg-gold hover:bg-goldlight text-forestdeep font-medium px-8 py-3.5 rounded-full transition min-h-[48px] flex items-center justify-center text-base">Call +44 20 8569 9369</a>
+    </div>
+    <div class="mt-6 flex items-center justify-center gap-2 text-sm text-cream/85">
+      <span class="text-goldlight tracking-wider" aria-label="Rated 4.7 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <span><strong class="text-cream">4.7</strong> · 343 Google reviews</span>
+    </div>
+    <p class="mt-3 text-xs tracking-wide text-cream/60">Card payment only</p>
+  </div>
+</section>
+
+<!-- Intro strip -->
+<section class="bg-parchment">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-3 gap-6 text-center">
+    <div>
+      <p class="font-serif text-2xl text-forest">Half caf&eacute;, half wine bar</p>
+      <p class="text-sm text-ink/70 mt-1">The front section turns into a wine bar in the early evening — made for a pre-dinner catch-up with friends.</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-forest">French natural wine</p>
+      <p class="text-sm text-ink/70 mt-1">By the glass &pound;8.50&ndash;&pound;15, bottles &pound;42&ndash;&pound;75; Champagne from &pound;58 a bottle.</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-forest">Two London homes</p>
+      <p class="text-sm text-ink/70 mt-1">St Martin&rsquo;s Lane, near Trafalgar Square, and 126 King&rsquo;s Road, Chelsea.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+  <div class="text-center mb-10">
+    <p class="tracking-[0.3em] uppercase text-gold text-xs mb-3">The Menu</p>
+    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-forest">Wine-bar plates &amp; breakfast</h2>
+    <div class="gold-rule w-24 mx-auto mt-6"></div>
+  </div>
+
+  <h3 class="font-serif text-2xl text-forest mb-6">Wine-bar plates</h3>
+  <div class="grid sm:grid-cols-2 gap-x-12 gap-y-7 mb-12">
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Olive Bowl</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;5</span></div>
+      <p class="text-sm text-ink/70 mt-1">Greek black olives</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Mushroom Cocotte</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;10</span></div>
+      <p class="text-sm text-ink/70 mt-1">Baked eggs with creamy mushroom sauce</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Garlic Bruschetta</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;4</span></div>
+      <p class="text-sm text-ink/70 mt-1">5 bruschetta with homemade garlic butter</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Ricotta, Walnuts &amp; Honey</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;10</span></div>
+      <p class="text-sm text-ink/70 mt-1">Ricotta cheese, toasted walnuts, honey and bruschetta</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Pizzette</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;4</span></div>
+      <p class="text-sm text-ink/70 mt-1">5 mini pizza with tomato sauce, olive oil, salt, basil</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Assiette 4 Fromages</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;18</span></div>
+      <p class="text-sm text-ink/70 mt-1">Oiselliere, Robiola di Roccaverano, Haut Barry, Napoleon</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Lobster Rolls</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;20</span></div>
+      <p class="text-sm text-ink/70 mt-1">Toasted buns with lobster sauce and crisps</p>
+    </div>
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Creme Brulee</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;4</span></div>
+      <p class="text-sm text-ink/70 mt-1">Classic French dessert</p>
+    </div>
+  </div>
+
+  <h3 class="font-serif text-2xl text-forest mb-6">Breakfast</h3>
+  <div class="grid sm:grid-cols-2 gap-x-12 gap-y-7">
+    <div>
+      <div class="flex items-baseline justify-between gap-3"><h4 class="font-serif text-xl font-semibold">Bread Basket</h4><span class="menu-dot flex-1"></span><span class="font-medium">&pound;6</span></div>
+      <p class="text-sm text-ink/70 mt-1">Bread basket with butter and jam — a highlight for one regular, &ldquo;generous, delicious and for only &pound;6 not at all expensive considering the central location.&rdquo;</p>
+    </div>
+    <div>
+      <h4 class="font-serif text-xl font-semibold">Eggs Benedict</h4>
+      <p class="text-sm text-ink/70 mt-1">With a pastry, coffee and juice — one guest&rsquo;s breakfast came to &pound;17 in total.</p>
+    </div>
+  </div>
+  <p class="text-sm text-ink/60 mt-8">Full wine list in the wine-bar menu on our site. To order by email: <a class="underline" href="mailto:chef@stgeorgemarket.co.uk">chef@stgeorgemarket.co.uk</a> (St Martin&rsquo;s Lane) or <a class="underline" href="mailto:info@stgeorgecoffee.co.uk">info@stgeorgecoffee.co.uk</a> (King&rsquo;s Road).</p>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="bg-forest text-cream">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+    <div class="text-center mb-10">
+      <p class="tracking-[0.3em] uppercase text-goldlight text-xs mb-3">What Guests Say</p>
+      <h2 class="font-serif text-3xl sm:text-5xl font-semibold">4.7 from 343 Google reviews</h2>
+      <div class="gold-rule w-24 mx-auto mt-6"></div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <figure class="bg-forestdeep rounded-2xl p-6 flex flex-col">
+        <span class="text-goldlight tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-lg leading-relaxed mt-3 flex-1">&ldquo;A short distance from Trafalgar Square, this coffee shop is ideally situated for a break on the way around the city. We stopped here for breakfast and were straight away impressed by the friendly service, quality of food and general ambience of the place.&hellip; The bread basket with butter and jam was a highlight for me.&rdquo;</blockquote>
+        <figcaption class="mt-4 text-sm text-cream/70">&mdash; Mark Deadman, Google review</figcaption>
+      </figure>
+      <figure class="bg-forestdeep rounded-2xl p-6 flex flex-col">
+        <span class="text-goldlight tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-lg leading-relaxed mt-3 flex-1">&ldquo;Nice ambience.. literally half cafe - half wine-bar, especially the front section.. happy medium and perfect for an early evening pre-dinner friend catch-up. Really loved what we ordered for snacking! Delicious ricotta-walnut-honey with crostini and tomato pizzettes (light and flaky!) and melt-in-your-mouth strawberry tartlets!!&rdquo;</blockquote>
+        <figcaption class="mt-4 text-sm text-cream/70">&mdash; Arati Ghosh, Google review</figcaption>
+      </figure>
+      <figure class="bg-forestdeep rounded-2xl p-6 flex flex-col">
+        <span class="text-goldlight tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-lg leading-relaxed mt-3 flex-1">&ldquo;Interesting little place. I purchased egg benedict, a tiny pastry of some sort, a coffee and a juice. &pound;17.00. Guess it is ok for this area. Decor is nice with school chairs and tiny tables. Rustic floor boards and brick walls.&rdquo;</blockquote>
+        <figcaption class="mt-4 text-sm text-cream/70">&mdash; Helena Kanoute, Google review</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Visit Us -->
+<section id="visit" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+  <div class="text-center mb-10">
+    <p class="tracking-[0.3em] uppercase text-gold text-xs mb-3">Visit Us</p>
+    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-forest">Find us by Trafalgar Square</h2>
+    <div class="gold-rule w-24 mx-auto mt-6"></div>
+  </div>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div>
+      <h3 class="font-serif text-2xl text-forest mb-3">St Martin&rsquo;s Lane</h3>
+      <address class="not-italic text-base leading-relaxed">112 St Martin&rsquo;s Ln<br>London WC2N 4BD, United Kingdom</address>
+      <p class="mt-4"><a href="tel:+442085699369" class="underline font-medium">+44 20 8569 9369</a></p>
+      <p class="mt-2 text-sm text-ink/70">Email orders: <a class="underline" href="mailto:chef@stgeorgemarket.co.uk">chef@stgeorgemarket.co.uk</a></p>
+      <a href="https://www.google.com/maps/place/St+George+Coffee+Shop+%26+Wine+Bar/data=!4m7!3m6!1s0x487605f13238a09d:0x34f0cffda1d430cc!8m2!3d51.5099237!4d-0.1271185!16s%2Fg%2F11s5tppj84!19sChIJnaA4MvEFdkgRzDDUof3P8DQ" target="_blank" rel="noopener" class="inline-flex items-center justify-center mt-6 bg-forest hover:bg-forestdeep text-cream font-medium px-6 py-3 rounded-full transition min-h-[48px]">Get Directions on Google Maps</a>
+      <h3 class="font-serif text-2xl text-forest mt-10 mb-3">Also at King&rsquo;s Road</h3>
+      <address class="not-italic text-base leading-relaxed">126 King&rsquo;s Rd<br>London SW3 4TR, United Kingdom</address>
+      <p class="mt-2 text-sm text-ink/70">Email orders: <a class="underline" href="mailto:info@stgeorgecoffee.co.uk">info@stgeorgecoffee.co.uk</a></p>
+    </div>
+    <div>
+      <h3 class="font-serif text-2xl text-forest mb-4">Opening hours — St Martin&rsquo;s Lane</h3>
+      <table class="w-full text-left text-base">
+        <tbody>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-medium">Tuesday&ndash;Friday</th><td class="py-3">Caf&eacute; 7:30am&ndash;4pm, Wine bar 5&ndash;10:30pm</td></tr>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-medium">Saturday</th><td class="py-3">Caf&eacute; 8am&ndash;4pm, Wine bar 5&ndash;10:30pm</td></tr>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-medium">Sunday</th><td class="py-3">Caf&eacute; 8am&ndash;4pm, Wine bar 5&ndash;9:30pm</td></tr>
+          <tr><th scope="row" class="py-3 pr-4 font-medium">Monday</th><td class="py-3">Closed</td></tr>
+        </tbody>
+      </table>
+      <h3 class="font-serif text-2xl text-forest mt-10 mb-4">Opening hours — King&rsquo;s Road</h3>
+      <table class="w-full text-left text-base">
+        <tbody>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-medium">Monday&ndash;Friday</th><td class="py-3">7:30am&ndash;6:00pm</td></tr>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-medium">Saturday&ndash;Sunday</th><td class="py-3">8:00am&ndash;6:00pm</td></tr>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-medium">Wine bar Mon&ndash;Sat</th><td class="py-3">4:30pm&ndash;9:00pm</td></tr>
+          <tr><th scope="row" class="py-3 pr-4 font-medium">Wine bar Sunday</th><td class="py-3">3:00pm&ndash;9:00pm</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-forestdeep text-cream/80">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 text-center sm:text-left">
+    <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6">
+      <div>
+        <p class="font-serif text-2xl text-cream">St George Coffee Shop &amp; Wine Bar</p>
+        <address class="not-italic text-sm mt-2 leading-relaxed">112 St Martin&rsquo;s Ln, London WC2N 4BD<br><a href="tel:+442085699369" class="underline">+44 20 8569 9369</a></address>
+      </div>
+      <div class="text-sm leading-relaxed">
+        <p class="text-cream font-medium">St Martin&rsquo;s Lane hours</p>
+        <p>Tue&ndash;Fri: Caf&eacute; 7:30am&ndash;4pm, Wine bar 5&ndash;10:30pm</p>
+        <p>Sat: Caf&eacute; 8am&ndash;4pm, Wine bar 5&ndash;10:30pm</p>
+        <p>Sun: Caf&eacute; 8am&ndash;4pm, Wine bar 5&ndash;9:30pm · Mon: Closed</p>
+      </div>
+    </div>
+    <p class="text-xs text-cream/50 mt-8 pt-6 border-t border-white/10">Demo website crafted by Artify Studio</p>
+  </div>
+</footer>
+
+<script>
+  var btn = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function () {
+    var open = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!open));
+  });
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); });
+  });
+</script>
+</body>
+</html>
